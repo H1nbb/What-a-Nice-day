@@ -1,27 +1,27 @@
 {
     "SPYI": {
-        "price": 50.42,
-        "dividend_yield": 12.53,
+        "price": 50.66,
+        "dividend_yield": 12.47,
         "ter": 0.1
     },
     "QQQI": {
-        "price": 48.59,
-        "dividend_yield": 15.61,
+        "price": 49.16,
+        "dividend_yield": 15.43,
         "ter": 0.1
     },
     "QQQY": {
-        "price": 18.85,
-        "dividend_yield": 36.16,
+        "price": 19.1,
+        "dividend_yield": 35.69,
         "ter": 0.1
     },
     "DIVO": {
-        "price": 45.66,
+        "price": 45.71,
         "dividend_yield": 6.55,
         "ter": 0.1
     },
     "JEPI": {
-        "price": 56.73,
-        "dividend_yield": 8.05,
+        "price": 56.81,
+        "dividend_yield": 8.03,
         "ter": 0.1
     },
     "SGOV": {
@@ -30,73 +30,73 @@
         "ter": 0.1
     },
     "SPY": {
-        "price": 728.32,
-        "dividend_yield": 1.04,
+        "price": 732.92,
+        "dividend_yield": 1.03,
         "ter": 0.1
     },
     "QQQ": {
-        "price": 650.99,
+        "price": 658.15,
         "dividend_yield": 0.47,
         "ter": 0.1
     },
     "VOO": {
-        "price": 669.79,
-        "dividend_yield": 1.11,
+        "price": 672.84,
+        "dividend_yield": 1.1,
         "ter": 0.1
     },
     "VT": {
-        "price": 150.18,
-        "dividend_yield": 1.61,
+        "price": 150.92,
+        "dividend_yield": 1.6,
         "ter": 0.1
     },
     "VXUS": {
-        "price": 79.52,
-        "dividend_yield": 2.5,
+        "price": 80.08,
+        "dividend_yield": 2.48,
         "ter": 0.1
     },
     "SPMO": {
-        "price": 124.0,
-        "dividend_yield": 0.89,
+        "price": 126.39,
+        "dividend_yield": 0.87,
         "ter": 0.1
     },
     "QQQM": {
-        "price": 268.05,
+        "price": 270.85,
         "dividend_yield": 0.49,
         "ter": 0.1
     },
     "SPYM": {
-        "price": 85.75,
+        "price": 86.15,
         "dividend_yield": 1.06,
         "ter": 0.1
     },
     "SOXX": {
-        "price": 134.07,
-        "dividend_yield": 0.31,
+        "price": 137.91,
+        "dividend_yield": 0.3,
         "ter": 0.1
     },
     "SCHD": {
-        "price": 35.67,
-        "dividend_yield": 2.96,
+        "price": 35.44,
+        "dividend_yield": 2.98,
         "ter": 0.1
     },
     "VWRA.L": {
-        "price": NaN,
+        "price": 183.64,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "CSPX.L": {
-        "price": NaN,
+        "price": 796.0,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "VUAA.L": {
-        "price": NaN,
+        "price": 142.74,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "0941.HK": {
-        "price": 77.75,
-        "dividend_yield": 6.97,
+        "price": 78.5,
+        "dividend_yield": 6.9,
         "ter": 0.1
     }
 }
