@@ -30,7 +30,7 @@
         "ter": 0.1
     },
     "SPY": {
-        "price": 739.27,
+        "price": 739.18,
         "dividend_yield": 1.03,
         "ter": 0.1
     },
@@ -65,7 +65,7 @@
         "ter": 0.1
     },
     "SPYM": {
-        "price": 87.01,
+        "price": 87.0,
         "dividend_yield": 1.05,
         "ter": 0.1
     },
@@ -80,23 +80,23 @@
         "ter": 0.1
     },
     "VWRA.L": {
-        "price": 184.64,
+        "price": 183.24,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "CSPX.L": {
-        "price": 799.86,
+        "price": 794.68,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "VUAA.L": {
-        "price": 143.42,
+        "price": 142.48,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "0941.HK": {
-        "price": NaN,
-        "dividend_yield": 0.0,
+        "price": 77.05,
+        "dividend_yield": 7.03,
         "ter": 0.1
     }
 }
