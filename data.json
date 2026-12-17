@@ -80,23 +80,23 @@
         "ter": 0.1
     },
     "VWRA.L": {
-        "price": 173.78,
+        "price": NaN,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "CSPX.L": {
-        "price": 751.65,
+        "price": NaN,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "VUAA.L": {
-        "price": 134.76,
+        "price": NaN,
         "dividend_yield": 0.0,
         "ter": 0.1
     },
     "0941.HK": {
-        "price": 77.7,
-        "dividend_yield": 6.98,
+        "price": 77.45,
+        "dividend_yield": 7.0,
         "ter": 0.1
     }
 }
